@@ -1,0 +1,10 @@
+[project]
+name = "tokest-reporter"
+version = "0.1.0"
+description = "Per-file token count estimates with pluggable heuristics"
+authors = [{ name = "T. Garcia" }]
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+tokest = "tokest:main"
